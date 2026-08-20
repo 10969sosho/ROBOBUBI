@@ -1,0 +1,41 @@
+model:
+  provider: openai-api
+  default: gpt-5.6-luna
+toolsets:
+  - review
+  - session_search
+platform_toolsets:
+  cli:
+    - review
+    - session_search
+  api_server:
+    - review
+    - session_search
+    - todo
+
+gateway:
+  api_server:
+    enabled: true
+    host: 127.0.0.1
+    port: 8643
+    key: YOUR_DIABLO_KEY
+    cors_origins: http://localhost:8000,http://127.0.0.1:8000
+
+agent:
+  bot_mode_protocol: true
+  disabled_toolsets:
+    - delegation
+    - mcp
+    - browser
+    - web
+    - cronjob
+    - voice
+    - image_gen
+plugins:
+  enabled: []
+_config_version: 37
+onboarding:
+  seen:
+    openclaw_residue_cleanup: true
+    tool_progress_prompt: true
+    busy_input_prompt: true

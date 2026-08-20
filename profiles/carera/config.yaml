@@ -1,0 +1,46 @@
+model:
+  provider: openai-api
+  default: gpt-5.6-luna
+toolsets:
+  - file
+  - session_search
+platform_toolsets:
+  cli:
+    - file
+    - session_search
+  api_server:
+    - file
+    - session_search
+    - todo
+    - terminal
+terminal:
+  backend: local
+  cwd: /Users/10969sosho/PROJECT
+
+gateway:
+  api_server:
+    enabled: true
+    host: 127.0.0.1
+    port: 8644
+    key: YOUR_CARERA_KEY
+    cors_origins: http://localhost:8000,http://127.0.0.1:8000
+    max_concurrent_runs: 0
+
+agent:
+  bot_mode_protocol: true
+  disabled_toolsets:
+    - delegation
+    - mcp
+    - browser
+    - web
+    - cronjob
+    - voice
+    - image_gen
+plugins:
+  enabled: []
+_config_version: 37
+onboarding:
+  seen:
+    openclaw_residue_cleanup: true
+    tool_progress_prompt: true
+    busy_input_prompt: true

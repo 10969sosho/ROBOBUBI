@@ -1,0 +1,22 @@
+# Secrets
+.env
+auth.json
+*.lock
+
+# Large files
+node/
+venv/
+bin/
+cache/
+sessions/
+terminal-sessions/
+sandboxes/
+image_cache/
+audio_cache/
+logs/
+state/
+hermes-agent/
+*.db
+*.db-shm
+*.db-wal
+.DS_Store
